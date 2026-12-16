@@ -15,7 +15,7 @@
     "repo": "ahmeds00006-hash/miqat-recitations",
     "tag": "recitations-v1",
     "tag_title_ar": "حزم صوت القراء — الإصدار الأول",
-    "status_ar": "مرفوع ومتحقق (HEAD 200 وأحجام مطابقة)"
+    "status_ar": "مرفوع ومتحقق: الأصلين بيرجعوا 200، والأحجام والـsha256 في المانيفست دي محسوبة من الملفات المرفوعة نفسها."
   },
   "counts": {
     "total": 34,
@@ -41,9 +41,9 @@
       "notes_ar": "مش موجود على everyayah ولا quran.com. تقسيم آية-آية لتلاوة الإذاعة في مشروع aziz1media المفتوح. متاح كمان نسخة ٦٤k عند upstream.",
       "package_asset": "minshawi-new-murattal-128.zip",
       "package_url": "https://github.com/ahmeds00006-hash/miqat-recitations/releases/download/recitations-v1/minshawi-new-murattal-128.zip",
-      "package_bytes": 1706000102,
-      "package_sha256": "66411650d5e4be20e3102addfee63634b353f3bee523e728dc63ba5510c33e9a",
-      "archive_root": "verses/",
+      "package_bytes": 1624343454,
+      "package_sha256": "b389ca6f195cf8bdf74c07bd699ca6939336ed11e02eab5989f7f326d11a2954",
+      "archive_root": "minsh/",
       "file_naming": "SSSAAA.mp3 (٣ أرقام للسورة + ٣ للآية)",
       "riwaya": "hafs",
       "riwaya_name_ar": "حفص عن عاصم",
@@ -51,7 +51,11 @@
       "ayah_by_ayah": true,
       "asset": "minshawi-new-murattal-128.zip",
       "size_bytes": 1624343454,
-      "sha256": "b389ca6f195cf8bdf74c07bd699ca6939336ed11e02eab5989f7f326d11a2954"
+      "sha256": "b389ca6f195cf8bdf74c07bd699ca6939336ed11e02eab5989f7f326d11a2954",
+      "package_files_count": 6236,
+      "package_extra_entries": [
+        "minsh/"
+      ]
     },
     {
       "order": 2,
@@ -68,13 +72,17 @@
       "ayah_by_ayah": false,
       "package_asset": "abdullah-khalaf-surah-128.zip",
       "package_url": "https://github.com/ahmeds00006-hash/miqat-recitations/releases/download/recitations-v1/abdullah-khalaf-surah-128.zip",
-      "package_bytes": 1500110888,
-      "package_sha256": "1257c9cbb0735678aa3bdf2864e4db3222ffde6f0989b48857de249dee0d2a71",
-      "archive_root": "",
+      "package_bytes": 1487057628,
+      "package_sha256": "6dd355a64b84e5f7e4c1257ae0d2d65e0f00e554d65d12855c29145dbba8fad9",
+      "archive_root": "khalaf/",
       "file_naming": "SSS.mp3 (رقم السورة بثلاثة أرقام)",
       "riwaya": "hafs",
       "riwaya_name_ar": "حفص عن عاصم",
-      "surah_count": 114
+      "surah_count": 114,
+      "package_files_count": 114,
+      "package_extra_entries": [
+        "khalaf/"
+      ]
     },
     {
       "order": 3,
@@ -623,5 +631,6 @@
       "incomplete": false,
       "ayah_by_ayah": true
     }
-  ]
+  ],
+  "verified_at": "2026-12-16"
 }
