@@ -14,7 +14,8 @@
   "release": {
     "repo": "ahmeds00006-hash/miqat-recitations",
     "tag": "recitations-v1",
-    "tag_title_ar": "حزم صوت القراء — الإصدار الأول"
+    "tag_title_ar": "حزم صوت القراء — الإصدار الأول",
+    "status_ar": "مرفوع ومتحقق (HEAD 200 وأحجام مطابقة)"
   },
   "counts": {
     "total": 34,
@@ -47,7 +48,10 @@
       "riwaya": "hafs",
       "riwaya_name_ar": "حفص عن عاصم",
       "surah_count": 114,
-      "ayah_by_ayah": true
+      "ayah_by_ayah": true,
+      "asset": "minshawi-new-murattal-128.zip",
+      "size_bytes": 1624343454,
+      "sha256": "b389ca6f195cf8bdf74c07bd699ca6939336ed11e02eab5989f7f326d11a2954"
     },
     {
       "order": 2,
